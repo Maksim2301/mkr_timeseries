@@ -1,0 +1,780 @@
+{
+  "scraping": {
+    "mode": "Веб-скрапінг (live HTTP + BeautifulSoup)",
+    "source": "https://index.minfin.com.ua/ua/markets/fuel/",
+    "total_requests": 108,
+    "success_requests": 108,
+    "failed_requests": 0,
+    "total_html_mb": 16.59,
+    "elapsed_sec": 53.04,
+    "rows_scraped": 750,
+    "columns": [
+      "A95",
+      "DT",
+      "LPG"
+    ]
+  },
+  "etl": {
+    "raw_rows": 750,
+    "daily_rows": 1086,
+    "weekly_rows": 156,
+    "monthly_rows": 36,
+    "start_date": "2023-12-01",
+    "end_date": "2026-11-20",
+    "raw_missing_per_col": {
+      "A95": 0,
+      "DT": 0,
+      "LPG": 0
+    },
+    "missing_business_days_count": 26,
+    "calendar_days_filled_pct": 30.94,
+    "outliers": {
+      "A95": [
+        {
+          "date": "2024-11-27",
+          "value": 53.21,
+          "local_median": 55.51,
+          "deviation": -2.3,
+          "robust_z": 7.67
+        },
+        {
+          "date": "2024-11-28",
+          "value": 53.1,
+          "local_median": 55.51,
+          "deviation": -2.41,
+          "robust_z": 8.03
+        },
+        {
+          "date": "2024-11-29",
+          "value": 52.51,
+          "local_median": 55.5,
+          "deviation": -2.99,
+          "robust_z": 9.97
+        },
+        {
+          "date": "2025-04-18",
+          "value": 53.45,
+          "local_median": 54.86,
+          "deviation": -1.41,
+          "robust_z": 4.7
+        },
+        {
+          "date": "2025-08-22",
+          "value": 57.07,
+          "local_median": 58.85,
+          "deviation": -1.78,
+          "robust_z": 5.93
+        },
+        {
+          "date": "2025-11-28",
+          "value": 56.4,
+          "local_median": 58.49,
+          "deviation": -2.09,
+          "robust_z": 6.97
+        }
+      ],
+      "DT": [
+        {
+          "date": "2024-11-27",
+          "value": 49.8,
+          "local_median": 52.03,
+          "deviation": -2.23,
+          "robust_z": 7.43
+        },
+        {
+          "date": "2024-11-28",
+          "value": 49.75,
+          "local_median": 52.03,
+          "deviation": -2.28,
+          "robust_z": 7.6
+        },
+        {
+          "date": "2024-11-29",
+          "value": 49.58,
+          "local_median": 52.03,
+          "deviation": -2.45,
+          "robust_z": 8.17
+        },
+        {
+          "date": "2025-04-18",
+          "value": 52.19,
+          "local_median": 53.57,
+          "deviation": -1.38,
+          "robust_z": 4.6
+        },
+        {
+          "date": "2025-08-22",
+          "value": 54.27,
+          "local_median": 55.98,
+          "deviation": -1.71,
+          "robust_z": 5.7
+        },
+        {
+          "date": "2025-11-28",
+          "value": 56.57,
+          "local_median": 58.38,
+          "deviation": -1.81,
+          "robust_z": 6.03
+        }
+      ],
+      "LPG": [
+        {
+          "date": "2024-11-29",
+          "value": 34.3,
+          "local_median": 35.43,
+          "deviation": -1.13,
+          "robust_z": 3.77
+        }
+      ]
+    }
+  },
+  "statistics": {
+    "A95": {
+      "descriptives": {
+        "n": 1086,
+        "mean": 61.735,
+        "median": 56.89,
+        "trimmed_mean_5": 60.79,
+        "std": 10.542,
+        "variance": 111.126,
+        "iqr": 5.3,
+        "mad": 2.06,
+        "cv_pct": 17.08,
+        "skewness": 1.421,
+        "excess_kurtosis": 0.813,
+        "min": 50.73,
+        "min_date": "2024-02-02",
+        "max": 90.09,
+        "max_date": "2026-10-27",
+        "start_val": 54.33,
+        "end_val": 85.85,
+        "total_change_abs": 31.52,
+        "total_change_pct": 58.02,
+        "daily_return_std_pct": 0.49
+      },
+      "normality_levels": {
+        "shapiro_stat": 0.763,
+        "shapiro_p": 7.389681966574249e-37,
+        "dagostino_stat": 231.2003,
+        "dagostino_p": 6.244302611178421e-51,
+        "jarque_bera_stat": 393.5132,
+        "jarque_bera_p": 3.545667355641375e-86,
+        "is_normal": false
+      },
+      "normality_returns": {
+        "shapiro_stat": 0.5264,
+        "shapiro_p": 1.1254836083055603e-40,
+        "dagostino_stat": 422.0874,
+        "dagostino_p": 2.2124643881452978e-92,
+        "jarque_bera_stat": 39335.0252,
+        "jarque_bera_p": 0.0,
+        "is_normal": false
+      },
+      "stationarity_levels": {
+        "adf_stat": 0.58,
+        "adf_p": 0.9871127393415072,
+        "adf_lags": 8,
+        "n_obs": 1077,
+        "kpss_c_stat": 3.7524,
+        "kpss_c_p": 0.01,
+        "kpss_ct_stat": 1.0848,
+        "kpss_ct_p": 0.01,
+        "verdict": "Нестаціонарний (одиничний корінь)"
+      },
+      "stationarity_diff": {
+        "adf_stat": -8.4815,
+        "adf_p": 1.3893727283779454e-13,
+        "adf_lags": 4,
+        "n_obs": 744,
+        "kpss_c_stat": 0.4907,
+        "kpss_c_p": 0.043769362553636976,
+        "kpss_ct_stat": 0.0637,
+        "kpss_ct_p": 0.1,
+        "verdict": "Тренд-стаціонарний / структурна нестабільність"
+      },
+      "stationarity_log_returns": {
+        "adf_stat": -9.221,
+        "adf_p": 1.779620752404605e-15,
+        "adf_lags": 4,
+        "n_obs": 744,
+        "kpss_c_stat": 0.4586,
+        "kpss_c_p": 0.051912300909118345,
+        "kpss_ct_stat": 0.0679,
+        "kpss_ct_p": 0.1,
+        "verdict": "Стаціонарний"
+      }
+    },
+    "DT": {
+      "descriptives": {
+        "n": 1086,
+        "mean": 62.787,
+        "median": 55.26,
+        "trimmed_mean_5": 61.293,
+        "std": 15.773,
+        "variance": 248.79,
+        "iqr": 7.858,
+        "mad": 2.73,
+        "cv_pct": 25.12,
+        "skewness": 1.4,
+        "excess_kurtosis": 0.383,
+        "min": 49.58,
+        "min_date": "2024-11-29",
+        "max": 104.64,
+        "max_date": "2026-11-05",
+        "start_val": 54.28,
+        "end_val": 100.27,
+        "total_change_abs": 45.99,
+        "total_change_pct": 84.73,
+        "daily_return_std_pct": 0.599
+      },
+      "normality_levels": {
+        "shapiro_stat": 0.6921,
+        "shapiro_p": 1.5381246760584318e-40,
+        "dagostino_stat": 215.528,
+        "dagostino_p": 1.5801121092531421e-47,
+        "jarque_bera_stat": 360.0424,
+        "jarque_bera_p": 6.573398080011571e-79,
+        "is_normal": false
+      },
+      "normality_returns": {
+        "shapiro_stat": 0.6096,
+        "shapiro_p": 5.610499921080998e-38,
+        "dagostino_stat": 425.4205,
+        "dagostino_p": 4.179446864172747e-93,
+        "jarque_bera_stat": 11907.4591,
+        "jarque_bera_p": 0.0,
+        "is_normal": false
+      },
+      "stationarity_levels": {
+        "adf_stat": -0.4437,
+        "adf_p": 0.9025436647168809,
+        "adf_lags": 8,
+        "n_obs": 1077,
+        "kpss_c_stat": 3.6354,
+        "kpss_c_p": 0.01,
+        "kpss_ct_stat": 1.0749,
+        "kpss_ct_p": 0.01,
+        "verdict": "Нестаціонарний (одиничний корінь)"
+      },
+      "stationarity_diff": {
+        "adf_stat": -6.0633,
+        "adf_p": 1.1983780229571536e-07,
+        "adf_lags": 4,
+        "n_obs": 744,
+        "kpss_c_stat": 0.3725,
+        "kpss_c_p": 0.08902444344635757,
+        "kpss_ct_stat": 0.0386,
+        "kpss_ct_p": 0.1,
+        "verdict": "Стаціонарний"
+      },
+      "stationarity_log_returns": {
+        "adf_stat": -6.6015,
+        "adf_p": 6.716932154956688e-09,
+        "adf_lags": 4,
+        "n_obs": 744,
+        "kpss_c_stat": 0.3848,
+        "kpss_c_p": 0.08370184482834768,
+        "kpss_ct_stat": 0.0426,
+        "kpss_ct_p": 0.1,
+        "verdict": "Стаціонарний"
+      }
+    },
+    "LPG": {
+      "descriptives": {
+        "n": 1086,
+        "mean": 36.205,
+        "median": 34.995,
+        "trimmed_mean_5": 35.714,
+        "std": 7.135,
+        "variance": 50.915,
+        "iqr": 6.992,
+        "mad": 3.515,
+        "cv_pct": 19.71,
+        "skewness": 1.003,
+        "excess_kurtosis": 1.398,
+        "min": 26.6,
+        "min_date": "2024-06-25",
+        "max": 62.4,
+        "max_date": "2026-11-20",
+        "start_val": 36.74,
+        "end_val": 62.4,
+        "total_change_abs": 25.66,
+        "total_change_pct": 69.84,
+        "daily_return_std_pct": 0.575
+      },
+      "normality_levels": {
+        "shapiro_stat": 0.9114,
+        "shapiro_p": 1.1780046400003772e-24,
+        "dagostino_stat": 165.9545,
+        "dagostino_p": 9.192642222071693e-37,
+        "jarque_bera_stat": 268.4518,
+        "jarque_bera_p": 5.086718724104515e-59,
+        "is_normal": false
+      },
+      "normality_returns": {
+        "shapiro_stat": 0.7744,
+        "shapiro_p": 7.662546247196878e-31,
+        "dagostino_stat": 142.7404,
+        "dagostino_p": 1.0099844378917609e-31,
+        "jarque_bera_stat": 1548.8106,
+        "jarque_bera_p": 0.0,
+        "is_normal": false
+      },
+      "stationarity_levels": {
+        "adf_stat": -0.2441,
+        "adf_p": 0.9330621353876911,
+        "adf_lags": 15,
+        "n_obs": 1070,
+        "kpss_c_stat": 4.0951,
+        "kpss_c_p": 0.01,
+        "kpss_ct_stat": 0.3069,
+        "kpss_ct_p": 0.01,
+        "verdict": "Нестаціонарний (одиничний корінь)"
+      },
+      "stationarity_diff": {
+        "adf_stat": -4.9191,
+        "adf_p": 3.201138327639441e-05,
+        "adf_lags": 5,
+        "n_obs": 743,
+        "kpss_c_stat": 0.5791,
+        "kpss_c_p": 0.024535351403666642,
+        "kpss_ct_stat": 0.1166,
+        "kpss_ct_p": 0.1,
+        "verdict": "Тренд-стаціонарний / структурна нестабільність"
+      },
+      "stationarity_log_returns": {
+        "adf_stat": -5.4429,
+        "adf_p": 2.7512379682844062e-06,
+        "adf_lags": 5,
+        "n_obs": 743,
+        "kpss_c_stat": 0.5551,
+        "kpss_c_p": 0.02926696669293903,
+        "kpss_ct_stat": 0.1296,
+        "kpss_ct_p": 0.08034730344733333,
+        "verdict": "Тренд-стаціонарний / структурна нестабільність"
+      }
+    }
+  },
+  "trends": {
+    "A95": {
+      "linear": {
+        "slope_per_day": 0.02797,
+        "slope_per_year": 10.22,
+        "r2": 0.6925,
+        "p_value": 6.994155970253605e-280
+      },
+      "poly2": {
+        "r2": 0.8994
+      },
+      "mann_kendall_weekly": {
+        "method": "Mann–Kendall + Sen's Slope (SciPy)",
+        "trend": "Зростаючий",
+        "p_value": 1.0835012609636152e-42,
+        "tau": 0.7392,
+        "sens_slope": 0.13666,
+        "is_significant": true,
+        "sens_slope_per_year": 7.13
+      },
+      "changepoints": [
+        {
+          "index": 143,
+          "date": "2024-04-22",
+          "price_at_break": 54.71,
+          "mean_before": 52.17,
+          "mean_after": 57.11,
+          "shift_abs": 4.94
+        },
+        {
+          "index": 825,
+          "date": "2026-03-05",
+          "price_at_break": 68.28,
+          "mean_before": 57.11,
+          "mean_after": 73.49,
+          "shift_abs": 16.38
+        },
+        {
+          "index": 966,
+          "date": "2026-07-24",
+          "price_at_break": 80.08,
+          "mean_before": 73.49,
+          "mean_after": 81.1,
+          "shift_abs": 7.61
+        },
+        {
+          "index": 1019,
+          "date": "2026-09-15",
+          "price_at_break": 86.17,
+          "mean_before": 81.1,
+          "mean_after": 89.17,
+          "shift_abs": 8.07
+        }
+      ]
+    },
+    "DT": {
+      "linear": {
+        "slope_per_day": 0.04034,
+        "slope_per_year": 14.74,
+        "r2": 0.6436,
+        "p_value": 4.4319511153892904e-245
+      },
+      "poly2": {
+        "r2": 0.8973
+      },
+      "mann_kendall_weekly": {
+        "method": "Mann–Kendall + Sen's Slope (SciPy)",
+        "trend": "Зростаючий",
+        "p_value": 1.0835012609636152e-42,
+        "tau": 0.7392,
+        "sens_slope": 0.12945,
+        "is_significant": true,
+        "sens_slope_per_year": 6.75
+      },
+      "changepoints": [
+        {
+          "index": 830,
+          "date": "2026-03-10",
+          "price_at_break": 72.92,
+          "mean_before": 54.44,
+          "mean_after": 83.72,
+          "shift_abs": 29.28
+        },
+        {
+          "index": 972,
+          "date": "2026-07-30",
+          "price_at_break": 90.66,
+          "mean_before": 83.72,
+          "mean_after": 97.48,
+          "shift_abs": 13.76
+        }
+      ]
+    },
+    "LPG": {
+      "linear": {
+        "slope_per_day": 0.01932,
+        "slope_per_year": 7.06,
+        "r2": 0.7213,
+        "p_value": 4.833722356798964e-303
+      },
+      "poly2": {
+        "r2": 0.764
+      },
+      "mann_kendall_weekly": {
+        "method": "Mann–Kendall + Sen's Slope (SciPy)",
+        "trend": "Зростаючий",
+        "p_value": 3.13274314808408e-31,
+        "tau": 0.6274,
+        "sens_slope": 0.12117,
+        "is_significant": true,
+        "sens_slope_per_year": 6.32
+      },
+      "changepoints": [
+        {
+          "index": 294,
+          "date": "2024-09-20",
+          "price_at_break": 32.28,
+          "mean_before": 28.36,
+          "mean_after": 35.54,
+          "shift_abs": 7.19
+        },
+        {
+          "index": 824,
+          "date": "2026-03-04",
+          "price_at_break": 39.97,
+          "mean_before": 35.54,
+          "mean_after": 44.6,
+          "shift_abs": 9.06
+        },
+        {
+          "index": 1051,
+          "date": "2026-10-17",
+          "price_at_break": 49.11,
+          "mean_before": 44.6,
+          "mean_after": 57.68,
+          "shift_abs": 13.08
+        }
+      ]
+    }
+  },
+  "seasonality": {
+    "A95": {
+      "weekly_strength_trend": 0.8011,
+      "weekly_strength_seasonality": 0.2669,
+      "monthly_strength_trend": 0.8553,
+      "monthly_strength_seasonality": 0.0965,
+      "top_periods": [
+        {
+          "period_weeks": 52.0,
+          "period_months": 12.0,
+          "power": 357.0431,
+          "power_share_pct": 28.4
+        },
+        {
+          "period_weeks": 78.0,
+          "period_months": 18.0,
+          "power": 332.7341,
+          "power_share_pct": 26.4
+        },
+        {
+          "period_weeks": 31.2,
+          "period_months": 7.2,
+          "power": 230.3234,
+          "power_share_pct": 18.3
+        }
+      ],
+      "kruskal_monthly": {
+        "stat": 18.382,
+        "p_value": 0.0731236200283229,
+        "is_significant": false,
+        "peak_month": 10,
+        "trough_month": 1
+      },
+      "kruskal_dayofweek": {
+        "stat": 30.392,
+        "p_value": 4.071958096936525e-06,
+        "is_significant": true
+      }
+    },
+    "DT": {
+      "weekly_strength_trend": 0.8162,
+      "weekly_strength_seasonality": 0.3799,
+      "monthly_strength_trend": 0.8829,
+      "monthly_strength_seasonality": 0.3915,
+      "top_periods": [
+        {
+          "period_weeks": 78.0,
+          "period_months": 18.0,
+          "power": 797.9151,
+          "power_share_pct": 23.1
+        },
+        {
+          "period_weeks": 26.0,
+          "period_months": 6.0,
+          "power": 566.1832,
+          "power_share_pct": 16.4
+        },
+        {
+          "period_weeks": 31.2,
+          "period_months": 7.2,
+          "power": 506.2082,
+          "power_share_pct": 14.6
+        }
+      ],
+      "kruskal_monthly": {
+        "stat": 12.62,
+        "p_value": 0.31886001862839386,
+        "is_significant": false,
+        "peak_month": 4,
+        "trough_month": 1
+      },
+      "kruskal_dayofweek": {
+        "stat": 8.986,
+        "p_value": 0.06145473710911166,
+        "is_significant": false
+      }
+    },
+    "LPG": {
+      "weekly_strength_trend": 0.7879,
+      "weekly_strength_seasonality": 0.2881,
+      "monthly_strength_trend": 0.8069,
+      "monthly_strength_seasonality": 0.2305,
+      "top_periods": [
+        {
+          "period_weeks": 78.0,
+          "period_months": 18.0,
+          "power": 471.7287,
+          "power_share_pct": 25.7
+        },
+        {
+          "period_weeks": 52.0,
+          "period_months": 12.0,
+          "power": 262.1211,
+          "power_share_pct": 14.3
+        },
+        {
+          "period_weeks": 39.0,
+          "period_months": 9.0,
+          "power": 250.7799,
+          "power_share_pct": 13.6
+        }
+      ],
+      "kruskal_monthly": {
+        "stat": 43.327,
+        "p_value": 9.526461855686242e-06,
+        "is_significant": true,
+        "peak_month": 12,
+        "trough_month": 7
+      },
+      "kruskal_dayofweek": {
+        "stat": 5.532,
+        "p_value": 0.23697383812524167,
+        "is_significant": false
+      }
+    }
+  },
+  "similarity": {
+    "corr_levels_pearson": {
+      "A95": {
+        "A95": 1.0,
+        "DT": 0.9789,
+        "LPG": 0.8443
+      },
+      "DT": {
+        "A95": 0.9789,
+        "DT": 1.0,
+        "LPG": 0.8708
+      },
+      "LPG": {
+        "A95": 0.8443,
+        "DT": 0.8708,
+        "LPG": 1.0
+      }
+    },
+    "corr_diff_daily_pearson": {
+      "A95": {
+        "A95": 1.0,
+        "DT": 0.7662,
+        "LPG": 0.4133
+      },
+      "DT": {
+        "A95": 0.7662,
+        "DT": 1.0,
+        "LPG": 0.5643
+      },
+      "LPG": {
+        "A95": 0.4133,
+        "DT": 0.5643,
+        "LPG": 1.0
+      }
+    },
+    "pairwise": {
+      "A95_vs_DT": {
+        "c1": "A95",
+        "c2": "DT",
+        "pearson_levels": 0.9789,
+        "pearson_diff_daily": 0.7662,
+        "pearson_diff_daily_p": 3.2543756739836574e-210,
+        "spearman_diff_daily": 0.6402,
+        "pearson_log_returns_raw": 0.8289,
+        "euclidean_z_levels": 6.771,
+        "cosine_sim_z_levels": 0.9789,
+        "cosine_sim_z_diff": 0.7662,
+        "dtw_weekly_raw": 15.492,
+        "dtw_weekly_norm": 0.0646,
+        "cointegration_t": -4.2577,
+        "cointegration_p": 0.002254518702679725,
+        "is_cointegrated": true,
+        "ccf_daily_best_lag": 0,
+        "ccf_daily_best_corr": 0.7662,
+        "ccf_weekly_best_lag": 0,
+        "ccf_weekly_best_corr": 0.7774
+      },
+      "A95_vs_LPG": {
+        "c1": "A95",
+        "c2": "LPG",
+        "pearson_levels": 0.8443,
+        "pearson_diff_daily": 0.4133,
+        "pearson_diff_daily_p": 5.103145872414817e-46,
+        "spearman_diff_daily": 0.3354,
+        "pearson_log_returns_raw": 0.4765,
+        "euclidean_z_levels": 18.39,
+        "cosine_sim_z_levels": 0.8443,
+        "cosine_sim_z_diff": 0.4133,
+        "dtw_weekly_raw": 34.469,
+        "dtw_weekly_norm": 0.1249,
+        "cointegration_t": -2.9222,
+        "cointegration_p": 0.1298741299378089,
+        "is_cointegrated": false,
+        "ccf_daily_best_lag": 0,
+        "ccf_daily_best_corr": 0.4133,
+        "ccf_weekly_best_lag": 1,
+        "ccf_weekly_best_corr": 0.3344
+      },
+      "DT_vs_LPG": {
+        "c1": "DT",
+        "c2": "LPG",
+        "pearson_levels": 0.8708,
+        "pearson_diff_daily": 0.5643,
+        "pearson_diff_daily_p": 2.9533922421902993e-92,
+        "spearman_diff_daily": 0.4695,
+        "pearson_log_returns_raw": 0.5856,
+        "euclidean_z_levels": 16.752,
+        "cosine_sim_z_levels": 0.8708,
+        "cosine_sim_z_diff": 0.5643,
+        "dtw_weekly_raw": 37.586,
+        "dtw_weekly_norm": 0.1408,
+        "cointegration_t": -2.6432,
+        "cointegration_p": 0.22066999064296489,
+        "is_cointegrated": false,
+        "ccf_daily_best_lag": 0,
+        "ccf_daily_best_corr": 0.5643,
+        "ccf_weekly_best_lag": 0,
+        "ccf_weekly_best_corr": 0.5805
+      }
+    },
+    "self_similarity": {
+      "A95": {
+        "hurst_trading_diff": 0.7642,
+        "hurst_weekly_diff": 0.7924,
+        "yoy_detrended_corr": {
+          "2024": {
+            "2024": 1.0,
+            "2025": 0.0677,
+            "2026": 0.0193
+          },
+          "2025": {
+            "2024": 0.0677,
+            "2025": 1.0,
+            "2026": -0.7384
+          },
+          "2026": {
+            "2024": 0.0193,
+            "2025": -0.7384,
+            "2026": 1.0
+          }
+        }
+      },
+      "DT": {
+        "hurst_trading_diff": 0.8394,
+        "hurst_weekly_diff": 0.7581,
+        "yoy_detrended_corr": {
+          "2024": {
+            "2024": 1.0,
+            "2025": 0.7589,
+            "2026": -0.4425
+          },
+          "2025": {
+            "2024": 0.7589,
+            "2025": 1.0,
+            "2026": -0.7847
+          },
+          "2026": {
+            "2024": -0.4425,
+            "2025": -0.7847,
+            "2026": 1.0
+          }
+        }
+      },
+      "LPG": {
+        "hurst_trading_diff": 0.8521,
+        "hurst_weekly_diff": 0.8705,
+        "yoy_detrended_corr": {
+          "2024": {
+            "2024": 1.0,
+            "2025": -0.0714,
+            "2026": 0.3376
+          },
+          "2025": {
+            "2024": -0.0714,
+            "2025": 1.0,
+            "2026": -0.2466
+          },
+          "2026": {
+            "2024": 0.3376,
+            "2025": -0.2466,
+            "2026": 1.0
+          }
+        }
+      }
+    }
+  }
+}
